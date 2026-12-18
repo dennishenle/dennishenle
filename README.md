@@ -2,7 +2,7 @@
 
 [![Profile Views](https://komarev.com/ghpvc/?username=dennishenle&color=blueviolet&style=flat-square)](https://github.com/dennishenle)
 
-I'm a **32-year-old Flutter Developer** based in **Ravensburg, Germany** 🇩🇪  
+I'm a **33-year-old Flutter and AI Developer** based in **Ravensburg, Germany** 🇩🇪  
 Passionate about building beautiful cross-platform apps, tinkering with AI, and spending time outdoors.
 
 ---
